@@ -9,7 +9,7 @@ if mods["bztin"] and data.raw.item["tinned-cable"] then
   frep.scale_result("cerys-nuclear-scrap-recycling", "tinned-cable", {independent_probability=2})
 end
 
-ftech.add_unlock("cerys-fulgoran-machine-quality-upgrades", "cerys-upgrade-fulgoran-moon-garden-quality")
+ftech.add_unlock("cerys-advanced-structure-repair", "cerys-upgrade-fulgoran-moon-garden-quality")
 ftech.add_unlock("cerys-fulgoran-cryogenics", "cerys-liquid-fertilizer")
 ftech.add_unlock("cerys-nitrogen-rich-mineral-processing", "cerys-crude-lunaponics")
 ftech.add_unlock("cerys-nitrogen-rich-mineral-processing", "cerys-tree-seed-synthesis")

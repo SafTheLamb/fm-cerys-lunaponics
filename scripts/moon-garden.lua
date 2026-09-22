@@ -137,7 +137,7 @@ function Public.tick_1_check_garden_quality_upgrades(surface)
 
 						e2.set_recipe(nil)
 
-						local old_input = e.get_inventory(defines.inventory.assembling_machine_input)
+						local old_input = e.get_inventory(defines.inventory.crafter_input)
 
 						local input = old_input.get_contents()
 						for _, m in pairs(input) do
